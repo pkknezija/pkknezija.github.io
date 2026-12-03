@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T03:35:44.673Z",
+  "updated": "2026-12-03T11:46:34.383Z",
   "teams": [
     {
       "name": "KNEŽIJA DRINKING DWARVES",
@@ -587,26 +587,26 @@
       "standings": [
         {
           "pos": 1,
+          "name": "MOZART DUBRAVA",
+          "pts": 24,
+          "played": 11
+        },
+        {
+          "pos": 2,
           "name": "FAKINI KNEŽIJA",
           "pts": 24,
           "played": 10
         },
         {
-          "pos": 2,
+          "pos": 3,
           "name": "PK ZAPAD 1",
           "pts": 23,
           "played": 10
         },
         {
-          "pos": 3,
+          "pos": 4,
           "name": "VIZITA",
           "pts": 22,
-          "played": 10
-        },
-        {
-          "pos": 4,
-          "name": "MOZART DUBRAVA",
-          "pts": 21,
           "played": 10
         },
         {
@@ -637,7 +637,7 @@
           "pos": 9,
           "name": "QUATTRO SOPNICA",
           "pts": 8,
-          "played": 10
+          "played": 11
         },
         {
           "pos": 10,
