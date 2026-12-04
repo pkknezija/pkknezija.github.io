@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:26:10.235Z",
+  "updated": "2026-12-04T23:30:15.814Z",
   "teams": [
     {
       "name": "KNEŽIJA DRINKING DWARVES",
@@ -334,56 +334,56 @@
         {
           "pos": 1,
           "name": "BULLDOG CBM",
-          "pts": 30,
-          "played": 10
+          "pts": 33,
+          "played": 11
         },
         {
           "pos": 2,
           "name": "IPA ZAGREB 3",
-          "pts": 24,
-          "played": 10
+          "pts": 25,
+          "played": 11
         },
         {
           "pos": 3,
           "name": "KNEŽIJA UNITED",
-          "pts": 22,
-          "played": 10
+          "pts": 25,
+          "played": 11
         },
         {
           "pos": 4,
-          "name": "MOZART GENTLEMEN",
-          "pts": 15,
-          "played": 10
+          "name": "MAK DARTS",
+          "pts": 16,
+          "played": 11
         },
         {
           "pos": 5,
-          "name": "KOCKA APEX",
+          "name": "MOZART GENTLEMEN",
           "pts": 15,
-          "played": 10
+          "played": 11
         },
         {
           "pos": 6,
-          "name": "MAK DARTS",
-          "pts": 14,
-          "played": 10
+          "name": "KOCKA APEX",
+          "pts": 15,
+          "played": 11
         },
         {
           "pos": 7,
-          "name": "JANJE FENIKS",
-          "pts": 12,
-          "played": 10
+          "name": "CB X",
+          "pts": 13,
+          "played": 11
         },
         {
           "pos": 8,
-          "name": "CB X",
-          "pts": 10,
-          "played": 10
+          "name": "JANJE FENIKS",
+          "pts": 12,
+          "played": 11
         },
         {
           "pos": 9,
           "name": "BLACK M 2",
-          "pts": 9,
-          "played": 10
+          "pts": 11,
+          "played": 11
         },
         {
           "pos": 10,
@@ -394,8 +394,8 @@
         {
           "pos": 11,
           "name": "SREDNJACI",
-          "pts": 4,
-          "played": 10
+          "pts": 5,
+          "played": 11
         }
       ],
       "matches": [
@@ -493,9 +493,9 @@
           "round": 12,
           "home": "KOCKA APEX",
           "away": "KNEŽIJA UNITED",
-          "hs": 0,
-          "as": 0,
-          "played": false,
+          "hs": 7,
+          "as": 9,
+          "played": true,
           "date": "2026-12-04T19:00:00+01:00"
         },
         {
@@ -587,21 +587,21 @@
       "standings": [
         {
           "pos": 1,
-          "name": "MOZART DUBRAVA",
-          "pts": 24,
+          "name": "FAKINI KNEŽIJA",
+          "pts": 27,
           "played": 11
         },
         {
           "pos": 2,
-          "name": "FAKINI KNEŽIJA",
-          "pts": 24,
-          "played": 10
+          "name": "PK ZAPAD 1",
+          "pts": 26,
+          "played": 11
         },
         {
           "pos": 3,
-          "name": "PK ZAPAD 1",
-          "pts": 23,
-          "played": 10
+          "name": "MOZART DUBRAVA",
+          "pts": 24,
+          "played": 11
         },
         {
           "pos": 4,
@@ -613,25 +613,25 @@
           "pos": 5,
           "name": "HOLLYWOOD T1",
           "pts": 18,
-          "played": 10
+          "played": 11
         },
         {
           "pos": 6,
-          "name": "DINAMO ZG",
-          "pts": 14,
-          "played": 10
+          "name": "JANJE TEAM",
+          "pts": 16,
+          "played": 11
         },
         {
           "pos": 7,
-          "name": "JANJE TEAM",
-          "pts": 13,
-          "played": 10
+          "name": "BILLIONAIRES 3 PROMILA",
+          "pts": 15,
+          "played": 11
         },
         {
           "pos": 8,
-          "name": "BILLIONAIRES 3 PROMILA",
-          "pts": 12,
-          "played": 10
+          "name": "DINAMO ZG",
+          "pts": 14,
+          "played": 11
         },
         {
           "pos": 9,
@@ -643,13 +643,13 @@
           "pos": 10,
           "name": "KOCKA WARRIORS",
           "pts": 8,
-          "played": 10
+          "played": 11
         },
         {
           "pos": 11,
           "name": "ŠARCI GAJNICE",
           "pts": 2,
-          "played": 10
+          "played": 11
         }
       ],
       "matches": [
@@ -747,9 +747,9 @@
           "round": 12,
           "home": "FAKINI KNEŽIJA",
           "away": "KOCKA WARRIORS",
-          "hs": 0,
-          "as": 0,
-          "played": false,
+          "hs": 11,
+          "as": 5,
+          "played": true,
           "date": "2026-12-04T19:00:00+01:00"
         },
         {
