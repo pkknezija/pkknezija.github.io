@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:56:00.437Z",
+  "updated": "2026-12-11T03:41:10.810Z",
   "teams": [
     {
       "name": "KNEŽIJA DRINKING DWARVES",
@@ -8,86 +8,86 @@
         {
           "pos": 1,
           "name": "DARTS POINT TEAM BAN",
-          "pts": 33,
-          "played": 11
+          "pts": 36,
+          "played": 12
         },
         {
           "pos": 2,
           "name": "IPA ZAGREB",
-          "pts": 30,
-          "played": 11
+          "pts": 32,
+          "played": 12
         },
         {
           "pos": 3,
           "name": "SESVETE",
-          "pts": 30,
-          "played": 11
+          "pts": 31,
+          "played": 12
         },
         {
           "pos": 4,
           "name": "BILLIONAIRES",
-          "pts": 27,
-          "played": 11
+          "pts": 30,
+          "played": 12
         },
         {
           "pos": 5,
           "name": "PANDA RAVNICE",
-          "pts": 24,
-          "played": 11
+          "pts": 27,
+          "played": 12
         },
         {
           "pos": 6,
           "name": "JANJE MIX TEAM",
           "pts": 20,
-          "played": 11
+          "played": 12
         },
         {
           "pos": 7,
           "name": "A1",
-          "pts": 15,
-          "played": 11
+          "pts": 18,
+          "played": 12
         },
         {
           "pos": 8,
           "name": "DC SUNSET",
-          "pts": 12,
-          "played": 11
+          "pts": 13,
+          "played": 12
         },
         {
           "pos": 9,
-          "name": "KNEŽIJA DRINKING DWARVES",
-          "pts": 10,
-          "played": 11
+          "name": "GOSPOĐE",
+          "pts": 13,
+          "played": 12
         },
         {
           "pos": 10,
-          "name": "GOSPOĐE",
+          "name": "KNEŽIJA DRINKING DWARVES",
           "pts": 10,
-          "played": 11
+          "played": 12
         },
         {
           "pos": 11,
           "name": "A1 OTPISANI",
-          "pts": 7,
-          "played": 11
+          "pts": 9,
+          "played": 12
         },
         {
           "pos": 12,
           "name": "AGRAM DARTS TEAM",
           "pts": 6,
-          "played": 11
+          "played": 12
         },
         {
           "pos": 13,
           "name": "DINAMO",
           "pts": 5,
-          "played": 11
+          "played": 12
         },
         {
           "pos": 14,
           "name": "JANJE ORION",
           "pts": 2,
-          "played": 11
+          "played": 12
         }
       ],
       "matches": [
@@ -194,9 +194,9 @@
           "round": 12,
           "home": "PANDA RAVNICE",
           "away": "KNEŽIJA DRINKING DWARVES",
-          "hs": 0,
-          "as": 0,
-          "played": false,
+          "hs": 10,
+          "as": 6,
+          "played": true,
           "date": "2026-12-10T19:00:00+01:00"
         },
         {
