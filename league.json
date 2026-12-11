@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T03:41:10.810Z",
+  "updated": "2026-12-11T20:13:16.907Z",
   "teams": [
     {
       "name": "KNEŽIJA DRINKING DWARVES",
@@ -502,9 +502,9 @@
           "round": 13,
           "home": "KNEŽIJA UNITED",
           "away": "BILLIONAIRES CASPER",
-          "hs": 0,
-          "as": 0,
-          "played": false,
+          "hs": 6,
+          "as": 1,
+          "played": true,
           "date": "2026-12-11T19:00:00+01:00"
         },
         {
