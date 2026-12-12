@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:13:16.907Z",
+  "updated": "2026-12-12T10:37:14.085Z",
   "teams": [
     {
       "name": "KNEŽIJA DRINKING DWARVES",
@@ -340,30 +340,30 @@
         {
           "pos": 2,
           "name": "IPA ZAGREB 3",
-          "pts": 25,
-          "played": 11
+          "pts": 28,
+          "played": 12
         },
         {
           "pos": 3,
           "name": "KNEŽIJA UNITED",
-          "pts": 25,
-          "played": 11
+          "pts": 28,
+          "played": 12
         },
         {
           "pos": 4,
+          "name": "KOCKA APEX",
+          "pts": 18,
+          "played": 12
+        },
+        {
+          "pos": 5,
           "name": "MAK DARTS",
           "pts": 16,
           "played": 11
         },
         {
-          "pos": 5,
-          "name": "MOZART GENTLEMEN",
-          "pts": 15,
-          "played": 11
-        },
-        {
           "pos": 6,
-          "name": "KOCKA APEX",
+          "name": "MOZART GENTLEMEN",
           "pts": 15,
           "played": 11
         },
@@ -377,7 +377,7 @@
           "pos": 8,
           "name": "JANJE FENIKS",
           "pts": 12,
-          "played": 11
+          "played": 12
         },
         {
           "pos": 9,
@@ -389,13 +389,13 @@
           "pos": 10,
           "name": "BILLIONAIRES CASPER",
           "pts": 7,
-          "played": 10
+          "played": 11
         },
         {
           "pos": 11,
           "name": "SREDNJACI",
           "pts": 5,
-          "played": 11
+          "played": 12
         }
       ],
       "matches": [
@@ -502,8 +502,8 @@
           "round": 13,
           "home": "KNEŽIJA UNITED",
           "away": "BILLIONAIRES CASPER",
-          "hs": 6,
-          "as": 1,
+          "hs": 12,
+          "as": 4,
           "played": true,
           "date": "2026-12-11T19:00:00+01:00"
         },
@@ -587,63 +587,63 @@
       "standings": [
         {
           "pos": 1,
+          "name": "PK ZAPAD 1",
+          "pts": 29,
+          "played": 12
+        },
+        {
+          "pos": 2,
           "name": "FAKINI KNEŽIJA",
           "pts": 27,
           "played": 11
         },
         {
-          "pos": 2,
-          "name": "PK ZAPAD 1",
-          "pts": 26,
-          "played": 11
-        },
-        {
           "pos": 3,
-          "name": "MOZART DUBRAVA",
-          "pts": 24,
+          "name": "VIZITA",
+          "pts": 25,
           "played": 11
         },
         {
           "pos": 4,
-          "name": "VIZITA",
-          "pts": 22,
-          "played": 10
+          "name": "MOZART DUBRAVA",
+          "pts": 24,
+          "played": 12
         },
         {
           "pos": 5,
           "name": "HOLLYWOOD T1",
           "pts": 18,
-          "played": 11
+          "played": 12
         },
         {
           "pos": 6,
-          "name": "JANJE TEAM",
-          "pts": 16,
-          "played": 11
+          "name": "DINAMO ZG",
+          "pts": 17,
+          "played": 12
         },
         {
           "pos": 7,
+          "name": "JANJE TEAM",
+          "pts": 16,
+          "played": 12
+        },
+        {
+          "pos": 8,
           "name": "BILLIONAIRES 3 PROMILA",
           "pts": 15,
           "played": 11
         },
         {
-          "pos": 8,
-          "name": "DINAMO ZG",
-          "pts": 14,
-          "played": 11
-        },
-        {
           "pos": 9,
-          "name": "QUATTRO SOPNICA",
-          "pts": 8,
-          "played": 11
+          "name": "KOCKA WARRIORS",
+          "pts": 11,
+          "played": 12
         },
         {
           "pos": 10,
-          "name": "KOCKA WARRIORS",
+          "name": "QUATTRO SOPNICA",
           "pts": 8,
-          "played": 11
+          "played": 12
         },
         {
           "pos": 11,
