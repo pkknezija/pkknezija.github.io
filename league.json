@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:37:14.085Z",
+  "updated": "2026-12-15T02:56:23.999Z",
   "teams": [
     {
       "name": "KNEŽIJA DRINKING DWARVES",
@@ -594,8 +594,8 @@
         {
           "pos": 2,
           "name": "FAKINI KNEŽIJA",
-          "pts": 27,
-          "played": 11
+          "pts": 29,
+          "played": 12
         },
         {
           "pos": 3,
@@ -648,8 +648,8 @@
         {
           "pos": 11,
           "name": "ŠARCI GAJNICE",
-          "pts": 2,
-          "played": 11
+          "pts": 3,
+          "played": 12
         }
       ],
       "matches": [
@@ -756,9 +756,9 @@
           "round": 13,
           "home": "ŠARCI GAJNICE",
           "away": "FAKINI KNEŽIJA",
-          "hs": 0,
-          "as": 0,
-          "played": false,
+          "hs": 8,
+          "as": 9,
+          "played": true,
           "date": "2026-12-14T19:00:00+01:00"
         },
         {
