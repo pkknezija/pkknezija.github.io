@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:23:36.041Z",
+  "updated": "2026-12-17T19:25:14.301Z",
   "teams": [
     {
       "name": "KNEŽIJA DRINKING DWARVES",
@@ -204,8 +204,8 @@
           "home": "KNEŽIJA DRINKING DWARVES",
           "away": "BILLIONAIRES",
           "hs": 0,
-          "as": 0,
-          "played": false,
+          "as": 8,
+          "played": true,
           "date": "2026-12-17T19:00:00+01:00"
         },
         {
